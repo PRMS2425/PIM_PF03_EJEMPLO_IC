@@ -20,4 +20,4 @@ public class App
     }
 }
 
-Corregido mensaje de la excepción para que pasen los tests
+Corregido mensaje de la excepción para que pasen los tests.
