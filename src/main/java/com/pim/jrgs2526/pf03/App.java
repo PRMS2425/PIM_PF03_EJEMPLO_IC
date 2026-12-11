@@ -19,5 +19,3 @@ public class App
         throw new IllegalArgumentException("Error al calcular la nota");
     }
 }
-
-Corregido mensaje de la excepción para que pasen los tests.
